@@ -3,7 +3,7 @@ import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 
 const galleryImages = [
-  { url: 'https://images.unsplash.com/photo-1519449556851-5720b33024e7?q=80&w=2400', alt: 'Rooftop pool at Saphire Hotel' },
+  { url: 'https://images.unsplash.com/photo-1519449556851-5720b33024e7?q=80&w=2400', alt: 'Rooftop pool at Sapphire Addis Hotel' },
   { url: 'https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?q=80&w=2400', alt: 'Restaurant dining room' },
   { url: 'https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=2400', alt: 'Hotel lobby' },
   { url: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=2400', alt: 'Spa relaxation room' },

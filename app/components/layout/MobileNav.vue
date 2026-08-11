@@ -29,7 +29,7 @@ defineEmits<{ 'update:open': [value: boolean] }>()
         </NuxtLink>
         <NuxtLink
           to="/rooms"
-          class="eyebrow mt-2 border border-ink/20 px-6 py-3 text-center text-ink"
+          class="eyebrow mt-2 rounded-md border border-ink/20 px-6 py-3 text-center text-ink"
           @click="$emit('update:open', false)"
         >
           Book Your Stay

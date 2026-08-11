@@ -14,7 +14,7 @@ onMounted(() => reveal(el.value, { y: 24 }))
       </h2>
       <NuxtLink
         to="/rooms"
-        class="eyebrow mt-10 inline-flex items-center gap-2 bg-ink px-9 py-4 text-ivory transition-colors hover:bg-sapphire"
+        class="eyebrow mt-10 inline-flex items-center gap-2 rounded-md bg-ink px-9 py-4 text-ivory transition-colors hover:bg-sapphire"
       >
         Book Your Stay <Icon name="lucide:arrow-right" class="size-3.5" />
       </NuxtLink>

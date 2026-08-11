@@ -46,16 +46,17 @@ function scrollToWidget() {
   <section class="relative flex min-h-[100dvh] flex-col justify-end overflow-hidden bg-ink">
     <div ref="bgEl" class="absolute inset-0">
       <NuxtImg
-        src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=2400"
-        alt="Saphire Hotel pool terrace at dusk"
+        src="/hotellobby.jpg"
+        alt="Sapphire Addis Hotel lobby lounge and dining area"
         class="h-full w-full object-cover"
         width="1920"
-        height="1080"
+        height="1280"
         format="webp"
         quality="80"
         preload
       />
-      <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-ink/10" />
+      <div class="absolute inset-0 bg-ink/35" />
+      <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/25" />
     </div>
 
     <div class="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-start px-6 pb-16 pt-40 lg:px-10 lg:pb-24">
@@ -74,12 +75,12 @@ function scrollToWidget() {
 
       <div ref="ctaEl" class="mt-10 flex flex-wrap items-center gap-5">
         <button
-          class="eyebrow bg-brass px-8 py-4 text-ink transition-colors hover:bg-brass-bright"
+          class="eyebrow rounded-md bg-brass px-8 py-4 text-ink transition-colors hover:bg-brass-bright"
           @click="scrollToWidget"
         >
           Book Your Stay
         </button>
-        <NuxtLink to="/rooms" class="eyebrow border border-ivory/40 px-8 py-4 text-ivory transition-colors hover:bg-ivory hover:text-ink">
+        <NuxtLink to="/rooms" class="eyebrow rounded-md border border-ivory/40 px-8 py-4 text-ivory transition-colors hover:bg-ivory hover:text-ink">
           Explore Rooms
         </NuxtLink>
       </div>

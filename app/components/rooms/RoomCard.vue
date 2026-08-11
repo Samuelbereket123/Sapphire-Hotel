@@ -8,7 +8,7 @@ const cover = computed(() => props.room.images[0])
 
 <template>
   <NuxtLink :to="`/rooms/${room.slug}`" class="group block">
-    <div class="relative aspect-[4/5] overflow-hidden bg-ink/5">
+    <div class="relative aspect-[4/5] overflow-hidden rounded-md bg-ink/5">
       <NuxtImg
         v-if="cover"
         :src="cover.url"

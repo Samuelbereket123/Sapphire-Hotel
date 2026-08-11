@@ -35,7 +35,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
   <div class="grid grid-cols-1 gap-2 sm:h-[560px] sm:grid-cols-4 sm:grid-rows-2">
     <button
       v-if="images[0]"
-      class="relative col-span-1 row-span-2 aspect-[4/3] overflow-hidden bg-ink/5 sm:col-span-2 sm:aspect-auto sm:h-full"
+      class="relative col-span-1 row-span-2 aspect-[4/3] overflow-hidden rounded-md bg-ink/5 sm:col-span-2 sm:aspect-auto sm:h-full"
       @click="open(0)"
     >
       <NuxtImg :src="images[0].url" :alt="images[0].alt" class="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]" width="1200" height="900" format="webp" preload />
@@ -44,7 +44,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
     <button
       v-for="(img, i) in images.slice(1, 3)"
       :key="img.url"
-      class="relative col-span-1 aspect-[4/3] overflow-hidden bg-ink/5 sm:col-span-2 sm:aspect-auto sm:h-full"
+      class="relative col-span-1 aspect-[4/3] overflow-hidden rounded-md bg-ink/5 sm:col-span-2 sm:aspect-auto sm:h-full"
       @click="open(i + 1)"
     >
       <NuxtImg :src="img.url" :alt="img.alt" class="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.03]" width="800" height="600" format="webp" loading="lazy" />

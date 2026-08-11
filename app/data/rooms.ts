@@ -11,7 +11,7 @@ export const rooms: RoomType[] = [
     tagline: 'Warm, quiet, and generously proportioned',
     description: 'A calm retreat with a king bed, garden views, and considered detail throughout.',
     longDescription:
-      'The Deluxe Room sets the tone for a stay at Saphire — warm timber tones, a deep soaking tub, and a private balcony overlooking the garden courtyard. Designed for travelers who want quiet comfort without compromise.',
+      'The Deluxe Room sets the tone for a stay at Sapphire — warm timber tones, a deep soaking tub, and a private balcony overlooking the garden courtyard. Designed for travelers who want quiet comfort without compromise.',
     capacity: 2,
     bed: '1 King Bed',
     sizeSqm: 32,
@@ -108,10 +108,10 @@ export const rooms: RoomType[] = [
     id: 'r6',
     slug: 'presidential-suite',
     name: 'Presidential Suite',
-    tagline: 'The Saphire signature stay',
+    tagline: 'The Sapphire signature stay',
     description: 'Our most exclusive address — a private terrace, dedicated service, and uninterrupted views.',
     longDescription:
-      'The Presidential Suite is the pinnacle of the Saphire experience: a private terrace, a dedicated service team, an in-suite dining room, and interiors finished with the same care as the hotel\'s public rooms.',
+      'The Presidential Suite is the pinnacle of the Sapphire experience: a private terrace, a dedicated service team, an in-suite dining room, and interiors finished with the same care as the hotel\'s public rooms.',
     capacity: 4,
     bed: '1 King Bed + 2 Sofa Beds',
     sizeSqm: 95,

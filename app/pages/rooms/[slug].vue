@@ -11,9 +11,9 @@ if (!room) {
 }
 
 useSeoMeta({
-  title: `${room.name} — Saphire Hotel`,
+  title: `${room.name} — Sapphire Addis Hotel`,
   description: room.description,
-  ogTitle: `${room.name} — Saphire Hotel`,
+  ogTitle: `${room.name} — Sapphire Addis Hotel`,
   ogDescription: room.description,
   ogType: 'website'
 })
@@ -64,7 +64,7 @@ const otherRooms = rooms.filter((r) => r.slug !== room.slug).slice(0, 3)
           </div>
         </div>
 
-        <aside class="h-fit border border-ink/10 p-8">
+        <aside class="h-fit rounded-md border border-ink/10 p-8">
           <p class="eyebrow text-charcoal/50">From</p>
           <p class="mt-2 font-display text-4xl text-ink">
             ${{ room.pricePerNight }} <span class="text-base font-normal text-charcoal/50">/ night</span>
@@ -73,12 +73,12 @@ const otherRooms = rooms.filter((r) => r.slug !== room.slug).slice(0, 3)
 
           <NuxtLink
             :to="{ path: '/booking', query: bookQuery }"
-            class="eyebrow mt-8 flex items-center justify-center gap-2 bg-ink px-6 py-4 text-ivory transition-colors hover:bg-sapphire"
+            class="eyebrow mt-8 flex items-center justify-center gap-2 rounded-md bg-ink px-6 py-4 text-ivory transition-colors hover:bg-sapphire"
           >
             Book Now <Icon name="lucide:arrow-right" class="size-3.5" />
           </NuxtLink>
 
-          <NuxtLink to="/rooms" class="eyebrow mt-3 flex items-center justify-center gap-2 border border-ink/15 px-6 py-4 text-ink hover:bg-ivory-dim">
+          <NuxtLink to="/rooms" class="eyebrow mt-3 flex items-center justify-center gap-2 rounded-md border border-ink/15 px-6 py-4 text-ink hover:bg-ivory-dim">
             Compare Rooms
           </NuxtLink>
         </aside>

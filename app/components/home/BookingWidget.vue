@@ -26,7 +26,7 @@ function search() {
 </script>
 
 <template>
-  <div class="w-full max-w-4xl bg-ivory/95 shadow-[0_20px_60px_-20px_rgba(8,18,32,0.6)] backdrop-blur-sm">
+  <div class="w-full max-w-4xl overflow-hidden rounded-md bg-ivory/95 shadow-[0_20px_60px_-20px_rgba(8,18,32,0.6)] backdrop-blur-sm">
     <form class="grid grid-cols-1 gap-px bg-ink/10 sm:grid-cols-2 lg:grid-cols-5" @submit.prevent="search">
       <label class="flex flex-col gap-1.5 bg-ivory px-5 py-4">
         <span class="eyebrow text-ink/50">Check In</span>

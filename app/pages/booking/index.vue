@@ -4,8 +4,8 @@ import { getRoomBySlug } from '~/data/rooms'
 const route = useRoute()
 
 useSeoMeta({
-  title: 'Review Your Stay — Saphire Hotel',
-  description: 'Review your dates, room, and total before completing your booking at Saphire Hotel.'
+  title: 'Review Your Stay — Sapphire Addis Hotel',
+  description: 'Review your dates, room, and total before completing your booking at Sapphire Addis Hotel.'
 })
 
 const roomSlug = computed(() => route.query.room as string | undefined)
@@ -56,7 +56,7 @@ const guestForm = reactive({ name: '', email: '', phone: '', requests: '' })
         <p class="max-w-sm text-sm text-charcoal/60">
           Choose your dates and a room first, and we'll bring the details here for review.
         </p>
-        <NuxtLink to="/rooms" class="eyebrow mt-2 border border-ink/20 px-6 py-3 text-ink hover:bg-ink hover:text-ivory">
+        <NuxtLink to="/rooms" class="eyebrow mt-2 rounded-md border border-ink/20 px-6 py-3 text-ink hover:bg-ink hover:text-ivory">
           Browse Rooms
         </NuxtLink>
       </div>
@@ -68,20 +68,20 @@ const guestForm = reactive({ name: '', email: '', phone: '', requests: '' })
             <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
               <label class="flex flex-col gap-2 text-sm">
                 <span class="text-charcoal/60">Full Name</span>
-                <input v-model="guestForm.name" type="text" class="border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass" required>
+                <input v-model="guestForm.name" type="text" class="rounded-md border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass" required>
               </label>
               <label class="flex flex-col gap-2 text-sm">
                 <span class="text-charcoal/60">Email</span>
-                <input v-model="guestForm.email" type="email" class="border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass" required>
+                <input v-model="guestForm.email" type="email" class="rounded-md border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass" required>
               </label>
               <label class="flex flex-col gap-2 text-sm">
                 <span class="text-charcoal/60">Phone</span>
-                <input v-model="guestForm.phone" type="tel" class="border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass">
+                <input v-model="guestForm.phone" type="tel" class="rounded-md border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass">
               </label>
             </div>
             <label class="mt-5 flex flex-col gap-2 text-sm">
               <span class="text-charcoal/60">Special Requests (optional)</span>
-              <textarea v-model="guestForm.requests" rows="3" class="border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass" />
+              <textarea v-model="guestForm.requests" rows="3" class="rounded-md border border-ink/15 bg-ivory px-4 py-3 outline-none focus:border-brass" />
             </label>
             <p class="mt-3 text-xs text-charcoal/40">No account needed — you can book as a guest.</p>
           </section>
@@ -92,7 +92,7 @@ const guestForm = reactive({ name: '', email: '', phone: '', requests: '' })
               <label
                 v-for="opt in extraOptions"
                 :key="opt.key"
-                class="flex cursor-pointer items-center justify-between border border-ink/10 px-5 py-4 text-sm"
+                class="flex cursor-pointer items-center justify-between rounded-md border border-ink/10 px-5 py-4 text-sm"
               >
                 <span class="flex items-center gap-3">
                   <input v-model="extras[opt.key]" type="checkbox" class="accent-brass">
@@ -104,7 +104,7 @@ const guestForm = reactive({ name: '', email: '', phone: '', requests: '' })
           </section>
         </div>
 
-        <aside class="h-fit border border-ink/10 p-8">
+        <aside class="h-fit rounded-md border border-ink/10 p-8">
           <p class="eyebrow text-charcoal/50">{{ room!.name }}</p>
           <p class="mt-1 font-display text-2xl text-ink">{{ checkIn }} &rarr; {{ checkOut }}</p>
           <p class="mt-1 text-sm text-charcoal/60">{{ nights }} Night{{ nights !== 1 ? 's' : '' }} &middot; {{ guests }} Guest{{ guests > 1 ? 's' : '' }} &middot; {{ roomsCount }} Room{{ roomsCount > 1 ? 's' : '' }}</p>
@@ -132,7 +132,7 @@ const guestForm = reactive({ name: '', email: '', phone: '', requests: '' })
           <button
             type="button"
             disabled
-            class="eyebrow mt-8 flex w-full cursor-not-allowed items-center justify-center gap-2 bg-ink/40 px-6 py-4 text-ivory"
+            class="eyebrow mt-8 flex w-full cursor-not-allowed items-center justify-center gap-2 rounded-md bg-ink/40 px-6 py-4 text-ivory"
           >
             Continue to Payment
           </button>

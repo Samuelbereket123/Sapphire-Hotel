@@ -42,8 +42,14 @@ const isDark = computed(() => isHome.value && !scrolled.value)
     :class="scrolled || !isHome ? 'bg-ivory/95 backdrop-blur-sm shadow-[0_1px_0_0_rgba(36,31,26,0.08)]' : 'bg-gradient-to-b from-ink/60 via-ink/25 to-transparent'"
   >
     <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
-      <NuxtLink to="/" class="font-display text-xl tracking-wide" :class="isDark ? 'text-ivory' : 'text-ink'">
-        Saphire <span :class="isDark ? 'text-brass-bright' : 'text-brass'">Hotel</span>
+      <NuxtLink to="/" class="flex items-center" aria-label="Sapphire Addis Hotel — Home">
+        <img
+          src="/sapphire Addis Hotel.png"
+          alt="Sapphire Addis Hotel"
+          width="165"
+          height="165"
+          class="h-12 w-12 lg:h-14 lg:w-14"
+        >
       </NuxtLink>
 
       <nav class="hidden items-center gap-9 lg:flex">
@@ -61,7 +67,7 @@ const isDark = computed(() => isHome.value && !scrolled.value)
       <div class="hidden lg:block">
         <NuxtLink
           to="/rooms"
-          class="eyebrow rounded-none border px-6 py-3 transition-colors"
+          class="eyebrow rounded-md border px-6 py-3 transition-colors"
           :class="isDark ? 'border-ivory/40 text-ivory hover:bg-ivory hover:text-ink' : 'border-ink/20 text-ink hover:bg-ink hover:text-ivory'"
         >
           Book Your Stay
