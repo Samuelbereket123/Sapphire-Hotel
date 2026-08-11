@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  /* Saphire Hotel palette — sapphire ink, warm ivory, brass, coffee */
+  --color-ink: #0e1a2b;
+  --color-ink-deep: #081220;
+  --color-ink-soft: #16283f;
+  --color-ivory: #f2ebdd;
+  --color-ivory-dim: #e9dfcc;
+  --color-sapphire: #2c5aa0;
+  --color-sapphire-bright: #4d7bc4;
+  --color-brass: #b08d57;
+  --color-brass-bright: #cba668;
+  --color-coffee: #6b4226;
+  --color-charcoal: #241f1a;
+
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --ease-lux: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    background-color: var(--color-ivory);
+    font-size: 112.5%;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-charcoal);
+    background-color: var(--color-ivory);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: var(--color-brass);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brass);
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    font-family: var(--font-body);
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+  }
+
+  /* Faceted signature motif: an angled hairline divider between sections */
+  .facet-divider {
+    position: relative;
+  }
+
+  .facet-divider::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--color-brass) 45%, var(--color-brass) 55%, transparent);
+    transform: skewY(-1.2deg);
+    transform-origin: left;
+  }
+
+  .facet-clip {
+    clip-path: polygon(0 2.5%, 100% 0, 100% 97.5%, 0 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
