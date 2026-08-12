@@ -16,7 +16,7 @@ const cover = computed(() => props.room.images[0])
         class="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
         width="800"
         height="1000"
-        format="webp"
+        provider="none"
         loading="lazy"
       />
       <div class="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/0 to-ink/0 opacity-60 transition-opacity duration-500 group-hover:opacity-90" />

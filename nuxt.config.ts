@@ -19,6 +19,11 @@ export default defineNuxtConfig({
     domains: ['images.unsplash.com'],
     ipx: {
       maxAge: 60 * 60 * 24 * 7
+    },
+    providers: {
+      none: {
+        provider: 'none'
+      }
     }
   },
 

@@ -115,7 +115,7 @@ onMounted(() => {
           :ref="(el) => setImageRef(el, i)"
           class="absolute inset-0"
         >
-          <NuxtImg :src="item.image" :alt="item.alt" class="h-full w-full object-cover" width="1200" height="1350" format="webp" loading="lazy" />
+          <NuxtImg :src="item.image" :alt="item.alt" class="h-full w-full object-cover" width="1200" height="1350" provider="none" loading="lazy" />
         </div>
         <div class="absolute inset-0 bg-ink/25" />
       </div>
@@ -138,7 +138,7 @@ onMounted(() => {
   <!-- Simplified mobile version: plain vertical stack, no pinning -->
   <section class="bg-ink lg:hidden">
     <div v-for="item in items" :key="item.key" class="relative flex min-h-[80dvh] flex-col justify-end overflow-hidden">
-      <NuxtImg :src="item.image" :alt="item.alt" class="absolute inset-0 h-full w-full object-cover" width="1200" height="1600" format="webp" loading="lazy" />
+      <NuxtImg :src="item.image" :alt="item.alt" class="absolute inset-0 h-full w-full object-cover" width="1200" height="1600" provider="none" loading="lazy" />
       <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-ink/10" />
       <div class="relative px-6 pb-16">
         <p class="eyebrow text-brass-bright">{{ item.index }} &mdash; {{ item.title }}</p>

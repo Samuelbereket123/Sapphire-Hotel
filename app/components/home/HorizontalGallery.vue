@@ -48,7 +48,7 @@ onMounted(() => {
   <section id="gallery" ref="sectionEl" class="relative hidden h-[100dvh] items-center overflow-hidden bg-ivory-dim lg:flex">
     <div ref="trackEl" class="flex items-center gap-6 pl-10 will-change-transform">
       <div v-for="(img, i) in galleryImages" :key="img.url" class="relative h-[62vh] flex-shrink-0 bg-ink/10" :class="i % 3 === 1 ? 'aspect-[3/4]' : 'aspect-[4/3]'">
-        <NuxtImg :src="img.url" :alt="img.alt" class="h-full w-full object-cover" width="1100" height="900" format="webp" loading="lazy" />
+        <NuxtImg :src="img.url" :alt="img.alt" class="h-full w-full object-cover" width="1100" height="900" provider="none" loading="lazy" />
       </div>
       <div class="w-10 flex-shrink-0" />
     </div>
@@ -58,7 +58,7 @@ onMounted(() => {
   <section class="bg-ivory-dim py-16 lg:hidden">
     <div class="flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-2">
       <div v-for="img in galleryImages" :key="img.url" class="relative aspect-[4/3] w-[85vw] flex-shrink-0 snap-center bg-ink/10">
-        <NuxtImg :src="img.url" :alt="img.alt" class="h-full w-full object-cover" width="1100" height="825" format="webp" loading="lazy" />
+        <NuxtImg :src="img.url" :alt="img.alt" class="h-full w-full object-cover" width="1100" height="825" provider="none" loading="lazy" />
       </div>
     </div>
   </section>
